@@ -1,0 +1,108 @@
+{
+  "username": "dasunjlk",
+  "header": {
+    "name": "DASUN JAYASANKA",
+    "role": "BSc (Hons) Artificial Intelligence undergraduate who builds web apps and AI projects.",
+    "location": "Moratuwa, Sri Lanka"
+  },
+  "about": [
+    {
+      "message": "feat: building animated square-grid GitHub profile cards",
+      "date": "today"
+    },
+    {
+      "message": "learn: multimodal AI agents and neural 3D reconstruction",
+      "date": "this week"
+    },
+    {
+      "message": "ship: EventHub RBAC platform & AirTrixx gesture controller",
+      "date": "last month"
+    },
+    {
+      "message": "edu: studying BSc (Hons) in Artificial Intelligence at the University of Moratuwa",
+      "date": "2024"
+    },
+    {
+      "message": "init: wrote my first lines of code and fell for building",
+      "date": "2021"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+  "projects": [
+    {
+      "name": "EventHub",
+      "url": "https://github.com/dasunjlk/EventHub",
+      "description": "Full-stack event management platform featuring multi-role dashboards and JWT access control.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["React + Vite", "Express + MongoDB", "JWT RBAC"]
+    },
+    {
+      "name": "AirTrixx",
+      "url": "https://github.com/dasunjlk/AirTrixx",
+      "description": "Touchless desktop gesture control system linking ESP32 motion sensors to a PyQt6 interface.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["ESP32", "Python", "PyQt6"]
+    },
+    {
+      "name": "VibeQuest",
+      "url": "https://github.com/dasunjlk/VibeQuest",
+      "description": "Interactive experience discovery app matching user moods with curated routes and challenges.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["React", "Node.js", "Web App"]
+    },
+    {
+      "name": "Sketch2CAD",
+      "url": "https://github.com/dasunjlk/Sketch2CAD",
+      "description": "AI-driven workflow transforming freehand 2D concept sketches into editable 3D CAD geometry.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["AI / Vision", "Python", "3D CAD"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "handle": "@dasunjlk",
+      "url": "https://instagram.com/dasunjlk",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "dasunjlk",
+      "url": "https://github.com/dasunjlk",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "handle": "in/dasunjlk",
+      "url": "https://linkedin.com/in/dasunjlk",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "handle": "dasunjayasankaperera2004@gmail.com",
+      "url": "mailto:dasunjayasankaperera2004@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
