@@ -30,12 +30,12 @@ export function renderLinkCard(link, index, theme) {
   const sqCss = buildWaveKeyframes({
     prefix: "lk-sq",
     count: 4,
-    durationSec: 10,
-    buildStartPct: 4 + index * 1.5,
-    buildSpanPct: 9,
+    durationSec: 12,
+    buildStartPct: 5 + index * 2,
+    buildSpanPct: 8,
     popDurationPct: 4,
-    clearStartPct: 88,
-    clearEndPct: 94,
+    clearStartPct: 89,
+    clearEndPct: 94.5,
     hiddenTransform: "scale(0.15)",
     overshootTransform: "scale(1.2)",
     settledTransform: "scale(1)",
@@ -43,18 +43,18 @@ export function renderLinkCard(link, index, theme) {
 
   const styleCss = `
     .lk-sq { opacity: 1; transform: scale(1); transform-box: fill-box; transform-origin: center; }
-    .lk-icon { opacity: 1; transform: scale(1); transform-box: fill-box; transform-origin: center; animation: lk-icon-kf 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-    .lk-txt { opacity: 1; transform: translateX(0); animation: lk-txt-kf 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .lk-icon { opacity: 1; transform: scale(1); transform-box: fill-box; transform-origin: center; animation: lk-icon-kf 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .lk-txt { opacity: 1; transform: translateX(0); animation: lk-txt-kf 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
 ${sqCss}
 @keyframes lk-icon-kf {
-  0%, ${2 + index * 1.5}% { opacity: 0; transform: scale(0.5); }
-  ${10 + index * 1.5}%, 88% { opacity: 1; transform: scale(1); }
-  94%, 100% { opacity: 0; transform: scale(0.5); }
+  0%, ${3 + index * 2}% { opacity: 0; transform: scale(0.5); }
+  ${10 + index * 2}%, 89% { opacity: 1; transform: scale(1); }
+  94.5%, 100% { opacity: 0; transform: scale(0.5); }
 }
 @keyframes lk-txt-kf {
-  0%, ${5 + index * 1.5}% { opacity: 0; transform: translateX(-6px); }
-  ${14 + index * 1.5}%, 88% { opacity: 1; transform: translateX(0); }
-  94%, 100% { opacity: 0; transform: translateX(-6px); }
+  0%, ${5 + index * 2}% { opacity: 0; transform: translateX(-6px); }
+  ${13 + index * 2}%, 89% { opacity: 1; transform: translateX(0); }
+  94.5%, 100% { opacity: 0; transform: translateX(-6px); }
 }`;
 
   const body = `  <g class="lk-icon">
