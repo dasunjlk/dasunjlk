@@ -47,36 +47,36 @@
   ],
   "projects": [
     {
+      "name": "GhostMind",
+      "url": "https://github.com/dasunjlk/GhostMind",
+      "description": "Invisible AI assistant for Windows with OCR screen reading and a stealth always-on-top overlay.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Python", "PyQt6", "OCR / LLM"]
+    },
+    {
+      "name": "NexLens",
+      "url": "https://github.com/dasunjlk/NexLens",
+      "description": "Context-aware visual recognition assistant built with Flutter and a Gemini-powered backend.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "tags": ["Dart", "Flutter", "Vision AI"]
+    },
+    {
+      "name": "Nexora",
+      "url": "https://github.com/dasunjlk/Nexora",
+      "description": "Windows 11 native Dynamic Island utility crafted in Rust for quick live system controls.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "tags": ["Rust", "Windows 11", "Desktop"]
+    },
+    {
       "name": "EventHub",
-      "url": "https://github.com/dasunjlk/EventHub",
-      "description": "Full-stack event management platform featuring multi-role dashboards and JWT access control.",
+      "url": "https://github.com/dasunjlk/EventHub---Event-Management-System",
+      "description": "Full-stack event management system with ticket booking, organizer dashboards, and auth.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "tags": ["React + Vite", "Express + MongoDB", "JWT RBAC"]
-    },
-    {
-      "name": "AirTrixx",
-      "url": "https://github.com/dasunjlk/AirTrixx",
-      "description": "Touchless desktop gesture control system linking ESP32 motion sensors to a PyQt6 interface.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["ESP32", "Python", "PyQt6"]
-    },
-    {
-      "name": "VibeQuest",
-      "url": "https://github.com/dasunjlk/VibeQuest",
-      "description": "Interactive experience discovery app matching user moods with curated routes and challenges.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "tags": ["React", "Node.js", "Web App"]
-    },
-    {
-      "name": "Sketch2CAD",
-      "url": "https://github.com/dasunjlk/Sketch2CAD",
-      "description": "AI-driven workflow transforming freehand 2D concept sketches into editable 3D CAD geometry.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["AI / Vision", "Python", "3D CAD"]
+      "tags": ["JavaScript", "Full Stack", "Web App"]
     }
   ],
   "links": [

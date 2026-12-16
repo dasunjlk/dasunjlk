@@ -52,35 +52,35 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dasunjlk/EventHub">
+  <a href="https://github.com/dasunjlk/GhostMind">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg">
-      <img alt="EventHub - Full-stack event management platform featuring multi-role dashboards and JWT access control." src="./profile/cards/project-1-light.svg" width="49%">
+      <img alt="GhostMind - Invisible AI assistant for Windows with OCR screen reading and a stealth always-on-top overlay." src="./profile/cards/project-1-light.svg" width="49%">
     </picture>
   </a>
-  <a href="https://github.com/dasunjlk/AirTrixx">
+  <a href="https://github.com/dasunjlk/NexLens">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg">
-      <img alt="AirTrixx - Touchless desktop gesture control system linking ESP32 motion sensors to a PyQt6 interface." src="./profile/cards/project-2-light.svg" width="49%">
+      <img alt="NexLens - Context-aware visual recognition assistant built with Flutter and a Gemini-powered backend." src="./profile/cards/project-2-light.svg" width="49%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dasunjlk/VibeQuest">
+  <a href="https://github.com/dasunjlk/Nexora">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg">
-      <img alt="VibeQuest - Interactive experience discovery app matching user moods with curated routes and challenges." src="./profile/cards/project-3-light.svg" width="49%">
+      <img alt="Nexora - Windows 11 native Dynamic Island utility crafted in Rust for quick live system controls." src="./profile/cards/project-3-light.svg" width="49%">
     </picture>
   </a>
-  <a href="https://github.com/dasunjlk/Sketch2CAD">
+  <a href="https://github.com/dasunjlk/EventHub---Event-Management-System">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg">
-      <img alt="Sketch2CAD - AI-driven workflow transforming freehand 2D concept sketches into editable 3D CAD geometry." src="./profile/cards/project-4-light.svg" width="49%">
+      <img alt="EventHub - Full-stack event management system with ticket booking, organizer dashboards, and auth." src="./profile/cards/project-4-light.svg" width="49%">
     </picture>
   </a>
 </p>
