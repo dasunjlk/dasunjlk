@@ -125,6 +125,57 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/dasunjlk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-5-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-5-light.svg">
+      <img alt="Nexux_KindBite - Collaborative food-sharing and community impact application built with team contributors." src="./profile/cards/project-5-light.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/dasunjlk/PhotonLink">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-6-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-6-light.svg">
+      <img alt="PhotonLink - Offline P2P optical file transfer using QR streams, color matrices, encryption, and recovery." src="./profile/cards/project-6-light.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/dasunjlk/agent-kernel">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-7-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-7-light.svg">
+      <img alt="Agent Kernel - Operating system for scalable enterprise AI agents with native MCP and A2A support." src="./profile/cards/project-7-light.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/dasunjlk/Unipulse">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-8-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-8-light.svg">
+      <img alt="Unipulse - Campus pulse web platform connecting university students with updates, clubs, and events." src="./profile/cards/project-8-light.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Kavee-ginty/AutoGenShopping">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-9-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-9-light.svg">
+      <img alt="AutoGenShopping - Multi-agent shopping assistant powered by AutoGen for automated product search and comparison." src="./profile/cards/project-9-light.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/tharananejan/sketch2cad">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-10-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-10-light.svg">
+      <img alt="Sketch2CAD - Multi-agent workflow generating 3D CAD models from sketches using Groq and DeepSeek." src="./profile/cards/project-10-light.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg">

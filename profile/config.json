@@ -77,6 +77,57 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "tags": ["JavaScript", "Full Stack", "Web App"]
+    },
+    {
+      "name": "Nexux_KindBite",
+      "url": "https://github.com/dasunjlk",
+      "citation": "contributed · external repo",
+      "description": "Collaborative food-sharing and community impact application built with team contributors.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Collaborative", "Team Repo", "Community"]
+    },
+    {
+      "name": "PhotonLink",
+      "url": "https://github.com/dasunjlk/PhotonLink",
+      "description": "Offline P2P optical file transfer using QR streams, color matrices, encryption, and recovery.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "tags": ["Dart", "Optical P2P", "Encryption"]
+    },
+    {
+      "name": "Agent Kernel",
+      "url": "https://github.com/dasunjlk/agent-kernel",
+      "description": "Operating system for scalable enterprise AI agents with native MCP and A2A support.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Python", "AI Agents", "MCP / A2A"]
+    },
+    {
+      "name": "Unipulse",
+      "url": "https://github.com/dasunjlk/Unipulse",
+      "description": "Campus pulse web platform connecting university students with updates, clubs, and events.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["TypeScript", "Web App", "Campus"]
+    },
+    {
+      "name": "AutoGenShopping",
+      "url": "https://github.com/Kavee-ginty/AutoGenShopping",
+      "citation": "contributed · @Kavee-ginty",
+      "description": "Multi-agent shopping assistant powered by AutoGen for automated product search and comparison.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Python", "AutoGen", "Multi-Agent"]
+    },
+    {
+      "name": "Sketch2CAD",
+      "url": "https://github.com/tharananejan/sketch2cad",
+      "citation": "contributed · @tharananejan",
+      "description": "Multi-agent workflow generating 3D CAD models from sketches using Groq and DeepSeek.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["Python", "Multi-Agent", "3D CAD"]
     }
   ],
   "links": [
