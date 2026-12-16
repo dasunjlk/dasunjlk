@@ -6,10 +6,12 @@ import {
   truncateText,
 } from "../svg.mjs";
 
-function apportionTo100(languages) {
+function apportionToSquares(languages, totalSquares = 144) {
   if (!Array.isArray(languages) || languages.length === 0) return [];
 
-  const sorted = [...languages].filter((l) => (l.size ?? l.percentage ?? 0) > 0).sort((a, b) => (b.size ?? b.percentage) - (a.size ?? a.percentage));
+  const sorted = [...languages]
+    .filter((l) => (l.size ?? l.percentage ?? 0) > 0)
+    .sort((a, b) => (b.size ?? b.percentage) - (a.size ?? a.percentage));
   if (sorted.length === 0) return [];
 
   const top = sorted.slice(0, 5);
@@ -23,41 +25,57 @@ function apportionTo100(languages) {
   const totalWeight = slices.reduce((acc, s) => acc + s.weight, 0);
   if (totalWeight <= 0) return [];
 
-  // Largest Remainder Method so percentages always sum to exactly 100
+  // Largest Remainder Method for both square counts (144) and display percentages (100)
   const raw = slices.map((s) => {
-    const exact = (s.weight / totalWeight) * 100;
-    const floor = Math.floor(exact);
-    return { ...s, pct: floor, rem: exact - floor };
+    const share = s.weight / totalWeight;
+    const exactSq = share * totalSquares;
+    const exactPct = share * 100;
+    return {
+      ...s,
+      squares: Math.floor(exactSq),
+      remSq: exactSq - Math.floor(exactSq),
+      pct: Math.floor(exactPct),
+      remPct: exactPct - Math.floor(exactPct),
+    };
   });
 
-  let remainder = 100 - raw.reduce((acc, r) => acc + r.pct, 0);
-  const byRem = [...raw].sort((a, b) => b.rem - a.rem);
-  for (let i = 0; i < byRem.length && remainder > 0; i++) {
-    byRem[i].pct += 1;
-    remainder -= 1;
+  let remSquares = totalSquares - raw.reduce((acc, r) => acc + r.squares, 0);
+  for (const item of [...raw].sort((a, b) => b.remSq - a.remSq)) {
+    if (remSquares <= 0) break;
+    item.squares += 1;
+    remSquares -= 1;
   }
 
-  return raw.filter((s) => s.pct > 0);
+  let remPct = 100 - raw.reduce((acc, r) => acc + r.pct, 0);
+  for (const item of [...raw].sort((a, b) => b.remPct - a.remPct)) {
+    if (remPct <= 0) break;
+    item.pct += 1;
+    remPct -= 1;
+  }
+
+  return raw.filter((s) => s.squares > 0);
 }
 
 export function renderLanguagesCard(data, theme) {
   const width = 630;
-  const height = 340;
+  const height = 384;
+  const cols = 12;
+  const totalSquares = cols * cols;
   const isSample = Boolean(data.isSample);
-  const slices = apportionTo100(data.languages ?? []);
+  const slices = apportionToSquares(data.languages ?? [], totalSquares);
 
-  const gridX = 36;
+  const gridX = 34;
   const gridY = 74;
   const sqSize = 18;
   const gap = 4;
   const pitch = sqSize + gap;
-  const waveBuckets = 34;
+  const waveBuckets = 36;
 
-  // Build 100 cell colors
+  // Build 144 cell colors
   const cellColors = [];
   slices.forEach((slice, idx) => {
     const color = theme.languagePalette[idx % theme.languagePalette.length];
-    for (let k = 0; k < slice.pct; k++) {
+    for (let k = 0; k < slice.squares; k++) {
       cellColors.push(color);
     }
   });
@@ -65,9 +83,9 @@ export function renderLanguagesCard(data, theme) {
   const baseCells = [];
   const fillCells = [];
 
-  for (let i = 0; i < 100; i++) {
-    const col = i % 10;
-    const row = Math.floor(i / 10);
+  for (let i = 0; i < totalSquares; i++) {
+    const col = i % cols;
+    const row = Math.floor(i / cols);
     const x = gridX + col * pitch;
     const y = gridY + row * pitch;
 
@@ -76,7 +94,7 @@ export function renderLanguagesCard(data, theme) {
     );
 
     if (i < cellColors.length) {
-      const wave = Math.min(waveBuckets - 1, Math.floor((i / 99) * waveBuckets));
+      const wave = Math.min(waveBuckets - 1, Math.floor((i / (totalSquares - 1)) * waveBuckets));
       fillCells.push(
         `  <rect class="lng-sq lng-sq-${wave}" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="3.5" fill="${cellColors[i]}" />`
       );
@@ -84,14 +102,14 @@ export function renderLanguagesCard(data, theme) {
   }
 
   // Legend on the right half
-  const legendX = 286;
-  const legendRight = width - 36;
-  const legendSpacing = slices.length >= 6 ? 34 : 38;
-  const legendStartY = 88;
+  const legendX = 322;
+  const legendRight = width - 34;
+  const legendSpacing = slices.length >= 6 ? 38 : 42;
+  const legendStartY = 104;
   const legendRows = slices.map((slice, idx) => {
     const ly = legendStartY + idx * legendSpacing;
     const color = theme.languagePalette[idx % theme.languagePalette.length];
-    const name = truncateText(slice.name, 16);
+    const name = truncateText(slice.name, 14);
 
     return `  <g class="lng-leg lng-leg-${idx}">
     <rect x="${legendX}" y="${ly - 11}" width="14" height="14" rx="3" fill="${color}" />
@@ -102,7 +120,7 @@ export function renderLanguagesCard(data, theme) {
 
   const emptyNote =
     slices.length === 0
-      ? `  <text x="${legendX}" y="176" font-size="13" fill="${theme.secondary}">No public language data found</text>`
+      ? `  <text x="${legendX}" y="196" font-size="13" fill="${theme.secondary}">No public language data found</text>`
       : "";
 
   const sqCss = buildWaveKeyframes({
@@ -139,23 +157,23 @@ export function renderLanguagesCard(data, theme) {
 ${sqCss}
 ${legCss}`;
 
-  const sampleBadge = isSample ? renderSampleBadge(theme, width - 36, 19) : "";
+  const sampleBadge = isSample ? renderSampleBadge(theme, width - 34, 19) : "";
 
   const body = `  <g>
-    <rect x="36" y="23" width="6" height="6" rx="1.5" fill="${theme.squares[4]}" />
-    <rect x="44" y="23" width="6" height="6" rx="1.5" fill="${theme.squares[2]}" />
-    <rect x="36" y="31" width="6" height="6" rx="1.5" fill="${theme.squares[3]}" />
-    <rect x="44" y="31" width="6" height="6" rx="1.5" fill="${theme.squares[1]}" />
-    <text x="60" y="34" class="card-title">LANGUAGES // 10x10</text>
+    <rect x="34" y="23" width="6" height="6" rx="1.5" fill="${theme.squares[4]}" />
+    <rect x="42" y="23" width="6" height="6" rx="1.5" fill="${theme.squares[2]}" />
+    <rect x="34" y="31" width="6" height="6" rx="1.5" fill="${theme.squares[3]}" />
+    <rect x="42" y="31" width="6" height="6" rx="1.5" fill="${theme.squares[1]}" />
+    <text x="58" y="34" class="card-title">LANGUAGES // 12x12</text>
   </g>
 ${sampleBadge}
-  <line x1="36" y1="54" x2="${width - 36}" y2="54" stroke="${theme.border}" stroke-width="1" />
+  <line x1="34" y1="54" x2="${width - 34}" y2="54" stroke="${theme.border}" stroke-width="1" />
 ${baseCells.join("\n")}
 ${fillCells.join("\n")}
 ${legendRows.join("\n")}
 ${emptyNote}
-  <text x="36" y="318" font-size="11" fill="${theme.secondary}">1 square = 1% of code</text>
-  <text x="${width - 36}" y="318" font-size="11" text-anchor="end" fill="${theme.secondary}">${slices.length} languages</text>`;
+  <text x="34" y="362" font-size="11" fill="${theme.secondary}">12x12 grid (144 squares)</text>
+  <text x="${width - 34}" y="362" font-size="11" text-anchor="end" fill="${theme.secondary}">${slices.length} languages</text>`;
 
   return { width, height, buildCard: (fontCss) => buildCardShell({ width, height, theme, fontCss, styleCss, body }) };
 }

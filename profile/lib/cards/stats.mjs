@@ -15,7 +15,7 @@ function calcLogBlocks(value, refMax, maxBlocks) {
 
 export function renderStatsCard(data, theme) {
   const width = 630;
-  const height = 340;
+  const height = 384;
   const stats = data.stats ?? {};
   const isSample = Boolean(data.isSample);
 
@@ -28,11 +28,11 @@ export function renderStatsCard(data, theme) {
   ];
 
   const maxVal = Math.max(1, ...metrics.map((m) => m.value));
-  const maxBlocks = 8;
-  const blockSize = 18;
-  const gap = 3;
+  const maxBlocks = 9;
+  const blockSize = 20;
+  const gap = 4;
   const pitch = blockSize + gap;
-  const baseBottomY = 266;
+  const baseBottomY = 308;
   const startX = 34;
   const colWidth = 112;
 
@@ -86,7 +86,7 @@ export function renderStatsCard(data, theme) {
       `  <text class="st-num st-num-${labelWaveIdx}" x="${cx}" y="${topY}" font-size="14.5" font-weight="700" text-anchor="middle" fill="${theme.text}">${esc(formatNumber(m.value))}</text>`
     );
     elements.push(
-      `  <text x="${cx}" y="288" font-size="12" text-anchor="middle" fill="${theme.secondary}">${esc(m.label)}</text>`
+      `  <text x="${cx}" y="332" font-size="12" text-anchor="middle" fill="${theme.secondary}">${esc(m.label)}</text>`
     );
   }
 
@@ -136,8 +136,8 @@ ${numCss}`;
 ${sampleBadge}
   <line x1="34" y1="54" x2="${width - 34}" y2="54" stroke="${theme.border}" stroke-width="1" />
 ${elements.join("\n")}
-  <text x="34" y="318" font-size="11" fill="${theme.secondary}">log10 block scale</text>
-  <text x="${width - 34}" y="318" font-size="11" text-anchor="end" fill="${theme.secondary}">${esc(formatNumber(stats.followers ?? 0))} followers</text>`;
+  <text x="34" y="362" font-size="11" fill="${theme.secondary}">log10 block scale</text>
+  <text x="${width - 34}" y="362" font-size="11" text-anchor="end" fill="${theme.secondary}">${esc(formatNumber(stats.followers ?? 0))} followers</text>`;
 
   return { width, height, buildCard: (fontCss) => buildCardShell({ width, height, theme, fontCss, styleCss, body }) };
 }

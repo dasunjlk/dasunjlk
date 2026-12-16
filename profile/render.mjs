@@ -79,7 +79,7 @@ function buildReadme(config, projectSlugs, linkSlugs) {
     `<p align="center">\n${pictureTag("stack", `${name}'s tech stack`, "100%")}\n</p>`
   );
   blocks.push(
-    `<p align="center">\n${pictureTag("stats", "GitHub statistics tower chart", "49%")}\n${pictureTag("languages", "Programming languages 10x10 percentage grid", "49%")}\n</p>`
+    `<p align="center">\n${pictureTag("stats", "GitHub statistics tower chart", "49%")}\n${pictureTag("languages", "Programming languages 12x12 grid", "49%")}\n</p>`
   );
   blocks.push(
     `<p align="center">\n${pictureTag("streak", "GitHub contribution year graph and longest streak", "100%")}\n</p>`

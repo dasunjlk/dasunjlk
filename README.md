@@ -31,7 +31,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg">
-    <img alt="Programming languages 10x10 percentage grid" src="./profile/cards/languages-light.svg" width="49%">
+    <img alt="Programming languages 12x12 grid" src="./profile/cards/languages-light.svg" width="49%">
   </picture>
 </p>
 
