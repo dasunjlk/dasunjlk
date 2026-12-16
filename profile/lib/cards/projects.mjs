@@ -56,6 +56,7 @@ export function renderProjectCard(project, index, theme) {
   const width = 630;
   const height = 216;
   const numLabel = String(index + 1).padStart(2, "0");
+  const citationLabel = project.citation ? `${project.citation} · ` : "";
   const descLines = wrapText(project.description ?? "", 58, 2);
   const tags = Array.isArray(project.tags) ? project.tags.slice(0, 3) : [];
   const langColor = project.languageColor ?? theme.accent;
@@ -140,7 +141,7 @@ ${tagCss}
 
   const body = `${sqMarkup.join("\n")}
   <g class="pj-body">
-    <text x="${width - 34}" y="33" font-size="11.5" font-weight="700" text-anchor="end" fill="${theme.secondary}">REPO ${numLabel}</text>
+    <text x="${width - 34}" y="33" font-size="11.5" font-weight="700" text-anchor="end" fill="${theme.secondary}">${esc(citationLabel)}REPO ${numLabel}</text>
     <text x="34" y="68" font-size="20" font-weight="700" fill="${theme.text}">${esc(project.name)}</text>
     ${arrowIcon}
 ${descMarkup}

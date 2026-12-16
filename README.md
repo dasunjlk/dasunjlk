@@ -36,11 +36,11 @@
       <img alt="LinkedIn: in/dasunjayasanka" src="./profile/cards/link-3-light.svg" width="23%">
     </picture>
   </a>
-  <a href="mailto:dasunjayasankaperera2004@gmail.com">
+  <a href="mailto:dasunjlk@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-4-light.svg">
-      <img alt="Email: dasunjayasankaperera2004@gmail.com" src="./profile/cards/link-4-light.svg" width="23%">
+      <img alt="Email: dasunjlk@gmail.com" src="./profile/cards/link-4-light.svg" width="23%">
     </picture>
   </a>
 </p>
