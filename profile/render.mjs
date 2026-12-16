@@ -75,6 +75,15 @@ function buildReadme(config, projectSlugs, linkSlugs) {
   blocks.push(
     `<p align="center">\n${pictureTag("about", `About ${name} as a git log graph`, "100%")}\n</p>`
   );
+
+  // Link buttons row at 23%
+  if (links.length > 0) {
+    const linkItems = links.map((l, idx) =>
+      linkedPictureTag(l.url, linkSlugs[idx], `${l.name}: ${l.handle}`, "23%")
+    );
+    blocks.push(`<p align="center">\n${linkItems.join("\n")}\n</p>`);
+  }
+
   blocks.push(
     `<p align="center">\n${pictureTag("stack", `${name}'s tech stack`, "100%")}\n</p>`
   );
@@ -104,14 +113,6 @@ function buildReadme(config, projectSlugs, linkSlugs) {
       );
     }
     blocks.push(`<p align="center">\n${pair.join("\n")}\n</p>`);
-  }
-
-  // Link buttons row at 23%
-  if (links.length > 0) {
-    const linkItems = links.map((l, idx) =>
-      linkedPictureTag(l.url, linkSlugs[idx], `${l.name}: ${l.handle}`, "23%")
-    );
-    blocks.push(`<p align="center">\n${linkItems.join("\n")}\n</p>`);
   }
 
   blocks.push(
