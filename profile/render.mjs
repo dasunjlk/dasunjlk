@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { renderAboutCard } from "./lib/cards/about.mjs";
+import { renderBadgesCard } from "./lib/cards/badges.mjs";
 import { renderFooterCard } from "./lib/cards/footer.mjs";
 import { renderHeaderCard } from "./lib/cards/header.mjs";
 import { renderLanguagesCard } from "./lib/cards/languages.mjs";
@@ -94,6 +95,9 @@ function buildReadme(config, projectSlugs, linkSlugs) {
     `<p align="center">\n${pictureTag("streak", "GitHub contribution year graph and longest streak", "100%")}\n</p>`
   );
   blocks.push(
+    `<p align="center">\n${pictureTag("badges", "GitHub milestones and achievement badges", "100%")}\n</p>`
+  );
+  blocks.push(
     `<p align="center">\n${pictureTag("projects-heading", "Featured Projects heading", "100%")}\n</p>`
   );
 
@@ -147,6 +151,7 @@ async function main() {
     { name: "stats", render: (theme) => renderStatsCard(data, theme) },
     { name: "languages", render: (theme) => renderLanguagesCard(data, theme) },
     { name: "streak", render: (theme) => renderStreakCard(data, theme) },
+    { name: "badges", render: (theme) => renderBadgesCard(data, theme) },
     { name: "projects-heading", render: (theme) => renderProjectsHeadingCard(config, theme) },
     ...projects.map((project, idx) => ({
       name: projectSlugs[idx],

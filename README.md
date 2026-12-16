@@ -29,11 +29,11 @@
       <img alt="GitHub: dasunjlk" src="./profile/cards/link-2-light.svg" width="23%">
     </picture>
   </a>
-  <a href="https://linkedin.com/in/dasunjlk">
+  <a href="https://www.linkedin.com/in/dasunjayasanka">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg">
-      <img alt="LinkedIn: in/dasunjlk" src="./profile/cards/link-3-light.svg" width="23%">
+      <img alt="LinkedIn: in/dasunjayasanka" src="./profile/cards/link-3-light.svg" width="23%">
     </picture>
   </a>
   <a href="mailto:dasunjayasankaperera2004@gmail.com">
@@ -71,6 +71,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
     <img alt="GitHub contribution year graph and longest streak" src="./profile/cards/streak-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/badges-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/cards/badges-light.svg">
+    <img alt="GitHub milestones and achievement badges" src="./profile/cards/badges-light.svg" width="100%">
   </picture>
 </p>
 
