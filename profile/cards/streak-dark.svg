@@ -11,7 +11,7 @@
       font-family: 'JetBrains Mono';
       font-style: normal;
       font-weight: 700;
-      src: url(data:font/woff2;base64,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) format('woff2');
+      src: url(data:font/woff2;base64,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) format('woff2');
     }
     svg {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -705,26 +705,27 @@
   <rect class="sk-yr sk-yr-17" x="808" y="102" width="11" height="11" rx="2.5" fill="#9A1218" />
   <rect class="sk-yr sk-yr-17" x="808" y="116" width="11" height="11" rx="2.5" fill="#5A0D12" />
   <rect class="sk-yr sk-yr-17" x="808" y="130" width="11" height="11" rx="2.5" fill="#5A0D12" />
-  <rect class="sk-yr sk-yr-17" x="808" y="144" width="11" height="11" rx="2.5" fill="#24100F" />
-  <rect class="sk-lit sk-lit-0" x="261.5" y="129.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-1" x="261.5" y="143.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-2" x="261.5" y="157.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-3" x="261.5" y="171.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-4" x="275.5" y="87.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-5" x="275.5" y="101.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-6" x="275.5" y="115.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-7" x="275.5" y="129.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-8" x="275.5" y="143.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-9" x="275.5" y="157.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-10" x="275.5" y="171.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-11" x="289.5" y="87.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-12" x="289.5" y="101.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-13" x="289.5" y="115.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-14" x="289.5" y="129.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-15" x="289.5" y="143.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-16" x="289.5" y="157.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-17" x="289.5" y="171.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
-  <rect class="sk-lit sk-lit-18" x="303.5" y="87.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-yr sk-yr-17" x="808" y="144" width="11" height="11" rx="2.5" fill="#5A0D12" />
+  <rect class="sk-yr sk-yr-17" x="808" y="158" width="11" height="11" rx="2.5" fill="#24100F" />
+  <rect class="sk-lit sk-lit-0" x="779.5" y="87.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-1" x="779.5" y="101.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-2" x="779.5" y="115.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-3" x="779.5" y="129.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-4" x="779.5" y="143.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-5" x="779.5" y="157.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-6" x="779.5" y="171.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-7" x="793.5" y="87.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-8" x="793.5" y="101.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-9" x="793.5" y="115.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-10" x="793.5" y="129.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-11" x="793.5" y="143.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-12" x="793.5" y="157.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-13" x="793.5" y="171.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-14" x="807.5" y="87.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-15" x="807.5" y="101.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-16" x="807.5" y="115.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-17" x="807.5" y="129.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
+  <rect class="sk-lit sk-lit-18" x="807.5" y="143.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
   <g>
     <text x="80" y="204" font-size="10.5" fill="#A98F8B">Less</text>
     <rect x="114" y="195" width="10" height="10" rx="2.5" fill="#24100F" />
@@ -740,21 +741,21 @@
     <rect x="850" y="72" width="382" height="48" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
     <rect x="864" y="85" width="8" height="8" rx="2" fill="#9A1218" />
     <text x="879" y="93" font-size="11" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
-    <text x="864" y="110" font-size="11" fill="#A98F8B">Dec 14, 2025 - Dec 17, 2026</text>
-    <text x="1218" y="102" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">1,311</text>
+    <text x="864" y="110" font-size="11" fill="#A98F8B">Dec 14, 2025 - Dec 18, 2026</text>
+    <text x="1218" y="102" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">1,325</text>
   </g>
   <g class="sk-box sk-box-1">
     <rect x="850" y="128" width="382" height="48" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
     <rect x="864" y="141" width="8" height="8" rx="2" fill="#E1141A" />
     <text x="879" y="149" font-size="11" font-weight="700" fill="#A98F8B">CURRENT STREAK</text>
-    <text x="864" y="166" font-size="11" fill="#A98F8B">Nov 29 - Dec 16</text>
-    <text x="1218" y="158" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">18 days</text>
+    <text x="864" y="166" font-size="11" fill="#A98F8B">Nov 29 - Dec 17</text>
+    <text x="1218" y="158" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">19 days</text>
   </g>
   <g class="sk-box sk-box-2">
     <rect x="850" y="184" width="382" height="48" rx="8" fill="#24100F" stroke="#FF5A5E" stroke-width="1" />
     <rect x="864" y="197" width="8" height="8" rx="2" fill="#FF5A5E" />
     <text x="879" y="205" font-size="11" font-weight="700" fill="#A98F8B">LONGEST STREAK</text>
-    <text x="864" y="222" font-size="11" fill="#A98F8B">Mar 18 - Apr 5</text>
+    <text x="864" y="222" font-size="11" fill="#A98F8B">Nov 29 - Dec 17</text>
     <text x="1218" y="214" font-size="16" font-weight="700" text-anchor="end" fill="#FF5A5E">19 days</text>
   </g>
 </svg>
