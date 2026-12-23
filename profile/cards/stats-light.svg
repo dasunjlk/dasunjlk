@@ -11,7 +11,7 @@
       font-family: 'JetBrains Mono';
       font-style: normal;
       font-weight: 700;
-      src: url(data:font/woff2;base64,d09GMgABAAAAAAWcABAAAAAACowAAAVDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAZBEICol0iAMLJAABNgIkAyQEIAWEJgcgDAcbYQijon4wTmJkf3nADRn4BpohIixUUYsjRDzKjC1adWi0ohXfHNMy1BkwvqlqWBRHf4ZrphMPx1weg//v5/5d+9ybTHJPSoS6iijvlVjI2sTmqzoCoQgdCvNBtrKq0/EfBvOqrKQi7dgLaKiD5JdJNLz7YgsinUzA63+nxrKqGxprEeNbSF7bQQOgdmyPhIlr6qJAZ9XiMx59LjIoOnw3o0gusT+f7mY20AHIFtwFay3quMIGARUAYAhRIAQkFkrmcWBLa4E/EWACADXq1YrWk3w38l91WUAoAGRbtH59JQPrwhjAIe68LoHhAwYlhqy4enAA4Jml6np0HChPqXgpj6e/HVttD2Apn5kmDJhJ4lY23Hk6lwfw4yXsMQWVMrwJyKmpYxAsT7l9hbkk7B8wbgL9wFAtKIHjAFNpvUb7AhAFg5BC3QGWwpDoBGRqzsR/3yOFTbxBgOEWwjw/BYBpALAcYDagu2DTAcZ4ErjQZXansDMMIIpyRlmurKoNxfTpkytfUK1YsHB25Zf9YqrT6fNev9D8e1jomQ+QBoNJvxio6hzjqj1JQdZe7TSs0PoIzD1EyuZ1C2u2phYHtbnimZsHjykkc4X0pElowEWXe8N+3G13zSGM9gyTN2jqrjOjQu3hFurIRZV57BsO5mBwtcHUdbExTCKr1yW1WY1EGhu46rR6Hh33fN9cAHsaQQLMradPT2KSKt32G7jcrnaq/fEcCW64LcxN5ydRnfa1rR4fIQwOMLFe70vvq2vK2npR5P3K7t9+W2i2n58dUldctbXfPOBqVXQFNFxhjr33l++7Pyxv2wnrVbixs4pOLgsrz8gILT8Kyh48MwzsbcCLZMo83JtfnY9VMHiMNh1U2LR62muCeE/Tq3vhKAQZCXsBKtWR9E4hV0Tv0JFSmYZkdIiGkGqCcBM8oi9BaAnlINPvPUJGJ1UFyh4MzjmVM1g/JDglAM2Wmf9nWlYRLwJKVGac2Ro6uIQP6dTjxTlr+tfE1sW02qu4tBYNLjUMNIGWwUU2Am8rzB1lqI+rj2mx1XBZ7UYCvNMcdf11ZQ0oMvZzqQOHBJAMiCvIgCGB6r4uUCTTUuhdQqaQAfQ1mVyTaJYayYeQCR+SSiFxPkWSmkpYfxIF1FqO/DsyedTafrNM8y2gov/LVx9LKiT6YZRD1MFAwuw10uQSNUFrE4jEQ1TyubOgHYyZLtkdP3NS8a7cy6sHrwKF6v69PvWDKXKUrMdlsJZMv79ngPf0hfYcj5u7h8hJbiPoNnXJegbYQZFcjzGa2EJFmzzdCrHx2QWVCNJVkDUftcDyTEk7v3WIwWQgz5RkLeH3oYrSpI1cOqWuF5VIulFqHZ0naRCl9aXxFmeVnAXdranhitIKmfU0tEckZ+vMTIXKzGablUSG49PGWN++NJGUxWBpNBqNwZoCXxAmu73J103LO8LY34oQ/sJvrFkAAH9w7fMvtjRr8Xo9ScgxAASfocn6NbTxaRt4YHwjWV+zLGXkyjRjQMiJ1WARkOKjAQiYZrqCt3L8cwEDnE5AsQS++hNzxUKnuEbBV25gtzHcyGqd3Iz5pJyclTKlBBWzuTkFX7lTqEi/0VQCgZOszLpYKLh0MdHr0UBNT0vHRUnNRcihi56FUxkrC6sSQlYmveqpOTjpWVmkgxAQDkca03lKejfUzaLkVmaNqPSH7r9TxMqmP8daoJlpMdudrjaHU48yQ3clB58wUOvBugXcfkLHygHS5vfpdrGlGplQKC197efcuiF6WJmhIyyLrjFawAtDvomBACL/Y4x+GQ8=) format('woff2');
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAT0ABAAAAAACWgAAASaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAZBEICodYhhkLIAABNgIkAyAEIAWEJgcgDAcbcwejoozQHZL9VYJtwLQf6iLMxuwOi2wombVuvdhXEryQfQ1GA9oC3/h5aHg/HoL9cO/u/5l4W8I94ZUQCX1tFU9k0xKoYtG8TX5er3oZHPIX1iQDrcYrZcWRs4Cqc0VXVrvQlXcVVLr/y/wbEzPuu9gynoDP1tkyDxFmA/qvsxEJ83/MdFGgs2rxGY8i/yLaIvv53sQLR5V3RweaeLp3dkBHflvb3pPhth944wiJtxGoB6QQqoVArX4RsD37SmvhgBI2gRkwqRUM+qjfddI28ALIqjJP5wsV5EoZBA6r9XERkR0gqRFwhq2HBuCWYXVd29hAvygyhmE3PyQ5ma8xjH3RUKKdQsZLLl8y0Bh+vPiwJjGKYymEJZqPgOYpUZkvyNMgfzCiKLYRQBVQNCeAZlDmqWEZCCIyRepeD5qDK6RW87ubP3yXa3TzvhDYQmAiTZBCB/+2DcQSiFVACUiFCEUtaL6B6pq2mprx+vq56tbWxno5FB7kwULtqBWn8NpmRJ2JsOMbEYiNlgkT2MCxNyxkVA/n2OTBJbSwcym2MOZkbsNsm4B3k5YWMCa2BZgS+GxBbMRATMTCmTgDYSUWxzxBDrhAHJrgNrbBp5RIKOpE2YSJzqvbpL/QA7BUEGMj1taCYgh2BwwYoIY1zFPE1S/VmDTjLyZ057xarB6xEKDM+SIxgAnfRvJEfm2tJ6DmoEsbVHAR6Zgvp6FpeSkkrgBMsK4ZNcTf2T1999VE8q3n0ZfJCzqc/uKUd3lsrFf5Eyl7/UzDPfWcdHVxModVUJ2Sw1Qhyhe1Gogih94o+ESS3wRGbQ8xk5U1TfRAtsrAFXbI8uTC9mK7Sq3jitrlY1wtSfaS+WS/er2eLB6x/L4tE3XouFC2N5r4MnF0b7TwZSE02Q79P2Q7J74JZJZYOeIWr9HMAkLIf5aReGGwJqgusMVZlSdo1nFUpmELNI+mO0hOa1rSjIkKpgKbHTV5kjYzCV91T+i/tOkg3TxAa/Gxg1wRwSniHhzDtf00pKv1PGGnTCwTPD6h1uga5Soz9z0hJt5zdSr5LlIZFUVGX5sHtbbH/x6vzlwcOGw5YYOKwQ8ff2SWp5EDObyH/FFQinvMAo1SSwpaC+WKsRLNscOEEy5t19TkyaPTxJQgu1uukRqs4qISq1RqLSZjXT+vBu3rF8hVEpHECAQYkWQZHDlZwT81yYeX+SZ8liSk51F7Y9OW/9XM4hO8Wbt9Bd7svfzzSyo6zxVfhEoJgi9Cm6dnMG+ZAhOsjjytSbwyGmUllkhWuUINCYGj+Ac1WVXtgUrsSykk6qwoRFmDFz7W5NDvJTlVe0EuLJsjlyZ1kCv0UpEqjYtjC+p1kitVe0FuUq/2f9QMxyl2Vp1sitA6WRh1q6dlpGdAK6ZFk3HpZGTjVsbOxi6TjJ1FD4qWi5uRnU0MQhYCB0drYhgqph46a4liMpIDJbz97YFc2RwGxyVPEVxMkRPbYtT2oNoOLggqx1LtTLS6sYWFetEM7FQAUqRsaaM5WqVi2bLpGWd/rleXLN3srLIPGDf7iYFUTAF3myGAkPwkzN4pBwA=) format('woff2');
     }
     svg {
       font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -283,7 +283,7 @@
   <rect class="st-blk st-blk-6" x="80" y="144" width="20" height="20" rx="3.5" fill="#E1141A" />
   <rect class="st-blk st-blk-7" x="80" y="120" width="20" height="20" rx="3.5" fill="#9A0B10" />
   <rect class="st-blk st-blk-8" x="80" y="96" width="20" height="20" rx="3.5" fill="#9A0B10" />
-  <text class="st-num st-num-0" x="90" y="86" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E0B0C">990</text>
+  <text class="st-num st-num-0" x="90" y="86" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E0B0C">1,029</text>
   <text x="90" y="332" font-size="12" text-anchor="middle" fill="#7A5E5A">Commits</text>
   <rect x="192" y="288" width="20" height="20" rx="3.5" fill="#F1E2DD" opacity="0.4" />
   <rect x="192" y="264" width="20" height="20" rx="3.5" fill="#F1E2DD" opacity="0.4" />
@@ -301,7 +301,7 @@
   <rect class="st-blk st-blk-13" x="192" y="192" width="20" height="20" rx="3.5" fill="#F08A80" />
   <rect class="st-blk st-blk-14" x="192" y="168" width="20" height="20" rx="3.5" fill="#E1141A" />
   <rect class="st-blk st-blk-15" x="192" y="144" width="20" height="20" rx="3.5" fill="#E1141A" />
-  <text class="st-num st-num-1" x="202" y="134" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E0B0C">208</text>
+  <text class="st-num st-num-1" x="202" y="134" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E0B0C">210</text>
   <text x="202" y="332" font-size="12" text-anchor="middle" fill="#7A5E5A">PRs</text>
   <rect x="304" y="288" width="20" height="20" rx="3.5" fill="#F1E2DD" opacity="0.4" />
   <rect x="304" y="264" width="20" height="20" rx="3.5" fill="#F1E2DD" opacity="0.4" />
@@ -319,7 +319,7 @@
   <rect class="st-blk st-blk-20" x="304" y="192" width="20" height="20" rx="3.5" fill="#F08A80" />
   <rect class="st-blk st-blk-21" x="304" y="168" width="20" height="20" rx="3.5" fill="#E1141A" />
   <rect class="st-blk st-blk-22" x="304" y="144" width="20" height="20" rx="3.5" fill="#E1141A" />
-  <text class="st-num st-num-2" x="314" y="134" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E0B0C">154</text>
+  <text class="st-num st-num-2" x="314" y="134" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E0B0C">192</text>
   <text x="314" y="332" font-size="12" text-anchor="middle" fill="#7A5E5A">Issues</text>
   <rect x="416" y="288" width="20" height="20" rx="3.5" fill="#F1E2DD" opacity="0.4" />
   <rect x="416" y="264" width="20" height="20" rx="3.5" fill="#F1E2DD" opacity="0.4" />
