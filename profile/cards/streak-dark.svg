@@ -853,7 +853,8 @@
   <rect class="sk-yr sk-yr-17" x="808" y="116" width="11" height="11" rx="2.5" fill="#5A0D12" />
   <rect class="sk-yr sk-yr-17" x="808" y="130" width="11" height="11" rx="2.5" fill="#5A0D12" />
   <rect class="sk-yr sk-yr-17" x="808" y="144" width="11" height="11" rx="2.5" fill="#24100F" />
-  <rect class="sk-yr sk-yr-17" x="808" y="158" width="11" height="11" rx="2.5" fill="#24100F" />
+  <rect class="sk-yr sk-yr-17" x="808" y="158" width="11" height="11" rx="2.5" fill="#5A0D12" />
+  <rect class="sk-yr sk-yr-17" x="808" y="172" width="11" height="11" rx="2.5" fill="#24100F" />
   <rect class="sk-lit sk-lit-0" x="695.5" y="87.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
   <rect class="sk-lit sk-lit-0" x="695.5" y="101.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
   <rect class="sk-lit sk-lit-1" x="695.5" y="115.5" width="12" height="12" rx="2.5" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.2" />
@@ -929,15 +930,15 @@
     <rect x="850" y="72" width="382" height="48" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
     <rect x="864" y="85" width="8" height="8" rx="2" fill="#9A1218" />
     <text x="879" y="93" font-size="11" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
-    <text x="864" y="110" font-size="11" fill="#A98F8B">Dec 28, 2025 - Jan 1, 2027</text>
-    <text x="1218" y="102" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">1,641</text>
+    <text x="864" y="110" font-size="11" fill="#A98F8B">Dec 28, 2025 - Jan 2, 2027</text>
+    <text x="1218" y="102" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">1,643</text>
   </g>
   <g class="sk-box sk-box-1">
     <rect x="850" y="128" width="382" height="48" rx="8" fill="#24100F" stroke="#2E1A1C" stroke-width="1" />
     <rect x="864" y="141" width="8" height="8" rx="2" fill="#E1141A" />
     <text x="879" y="149" font-size="11" font-weight="700" fill="#A98F8B">CURRENT STREAK</text>
-    <text x="864" y="166" font-size="11" fill="#A98F8B">No active streak</text>
-    <text x="1218" y="158" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">0 days</text>
+    <text x="864" y="166" font-size="11" fill="#A98F8B">Jan 1</text>
+    <text x="1218" y="158" font-size="16" font-weight="700" text-anchor="end" fill="#FBF3EC">1 day</text>
   </g>
   <g class="sk-box sk-box-2">
     <rect x="850" y="184" width="382" height="48" rx="8" fill="#24100F" stroke="#FF5A5E" stroke-width="1" />
